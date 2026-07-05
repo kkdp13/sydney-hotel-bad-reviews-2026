@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>รีวิวเชิงลบ 4 โรงแรม Sydney · 2026</title>
+<style>
+  :root{
+    --bg:#faf7f5; --card:#ffffff; --ink:#241f1d; --muted:#6b615c;
+    --line:#e9e0da; --rose:#b56576; --rose-soft:#f3e3e6; --rose-ink:#8a4453;
+    --bad:#c1443c; --warn:#c9862f; --ok:#3f7d58; --chip:#f1ebe7;
+    --shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(80,50,40,.06);
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#17130f; --card:#211b17; --ink:#efe7e1; --muted:#a99e96;
+      --line:#332a24; --rose:#d98999; --rose-soft:#3a2429; --rose-ink:#e7a9b5;
+      --bad:#e5695f; --warn:#e0a755; --ok:#6cbd8c; --chip:#2a221d;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme=light]{
+    --bg:#faf7f5; --card:#fff; --ink:#241f1d; --muted:#6b615c; --line:#e9e0da;
+    --rose:#b56576; --rose-soft:#f3e3e6; --rose-ink:#8a4453; --bad:#c1443c;
+    --warn:#c9862f; --ok:#3f7d58; --chip:#f1ebe7; --shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(80,50,40,.06);
+  }
+  :root[data-theme=dark]{
+    --bg:#17130f; --card:#211b17; --ink:#efe7e1; --muted:#a99e96; --line:#332a24;
+    --rose:#d98999; --rose-soft:#3a2429; --rose-ink:#e7a9b5; --bad:#e5695f;
+    --warn:#e0a755; --ok:#6cbd8c; --chip:#2a221d; --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Thai",Tahoma,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px; margin:0 auto; padding:32px 20px 80px}
+  header.hero{padding:16px 0 8px}
+  .kicker{color:var(--rose-ink); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.72rem}
+  h1{font-size:clamp(1.7rem,4.5vw,2.6rem); line-height:1.15; margin:.3em 0 .2em; letter-spacing:-.01em}
+  .sub{color:var(--muted); font-size:1rem; margin:0}
+  .meta{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 4px}
+  .chip{background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:4px 12px; font-size:.8rem; color:var(--muted)}
+
+  .note{
+    background:var(--rose-soft); border:1px solid var(--line);
+    border-radius:12px; padding:16px 18px; margin:24px 0; font-size:.92rem;
+  }
+  .note b{color:var(--rose-ink)}
+  .note ul{margin:8px 0 0; padding-left:20px} .note li{margin:3px 0}
+
+  section.hotel{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:20px 20px 8px; margin:22px 0; box-shadow:var(--shadow);
+  }
+  .htop{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:4px}
+  .hnum{font-size:.85rem; font-weight:800; color:var(--rose); background:var(--rose-soft);
+    width:28px; height:28px; border-radius:8px; display:grid; place-items:center; flex:none}
+  .htop h2{font-size:1.25rem; margin:0; flex:1 1 auto}
+  .verdict{font-size:.85rem; color:var(--muted); margin:2px 0 14px}
+  .verdict b{color:var(--ink)}
+
+  .tscroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 -4px}
+  table{width:100%; border-collapse:collapse; font-size:.86rem; min-width:640px}
+  th,td{text-align:left; padding:9px 10px; vertical-align:top; border-bottom:1px solid var(--line)}
+  th{font-size:.72rem; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); font-weight:700; white-space:nowrap}
+  tbody tr:last-child td{border-bottom:none}
+  .src{font-weight:700; white-space:nowrap}
+  .score{font-weight:800; white-space:nowrap}
+  .s-bad{color:var(--bad)} .s-warn{color:var(--warn)}
+  .na{color:var(--muted); font-style:italic; font-size:.82rem}
+  .date{white-space:nowrap; color:var(--muted); font-size:.82rem}
+  .rv a{color:var(--rose-ink); text-decoration:none; border-bottom:1px dotted var(--rose)}
+  .rv a:hover{border-bottom-style:solid}
+  .tag{display:inline-block; font-size:.68rem; font-weight:700; padding:1px 7px; border-radius:6px; margin-left:4px; vertical-align:middle}
+  .tag-bl{background:var(--chip); color:var(--warn); border:1px solid var(--line)}
+  .tag-fb{background:var(--chip); color:var(--muted); border:1px solid var(--line)}
+
+  .gaps{margin:12px 0 6px; font-size:.83rem; color:var(--muted)}
+  .gaps span{display:inline-flex; align-items:center; gap:5px; margin:4px 10px 4px 0}
+  .dot{width:8px;height:8px;border-radius:50%;flex:none}
+  .d-no{background:var(--muted)} .d-block{background:var(--warn)}
+  .aside{font-size:.82rem; color:var(--muted); border-top:1px dashed var(--line); margin-top:6px; padding-top:10px}
+  .aside a{color:var(--rose-ink)}
+
+  footer{margin-top:40px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.82rem}
+  footer a{color:var(--rose-ink)}
+  .toggle{position:fixed; top:14px; right:14px; background:var(--card); border:1px solid var(--line);
+    color:var(--muted); border-radius:999px; padding:6px 14px; font-size:.8rem; cursor:pointer; box-shadow:var(--shadow)}
+</style>
+</head>
+<body>
+<button class="toggle" id="tg" aria-label="สลับธีม">◐ ธีม</button>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="kicker">Sydney · เจาะเฉพาะรีวิวเชิงลบ</div>
+    <h1>รีวิวแย่ 4 โรงแรม Sydney</h1>
+    <p class="sub">คัดเฉพาะรีวิวเชิงลบล่าสุดจากหลายแพลตฟอร์ม พร้อมลิงก์ต้นทางทุกใบ · เน้นปี 2026 (ไม่พอ fallback 2024–2025 กำกับปีชัด)</p>
+    <div class="meta">
+      <span class="chip">อัปเดต 2026-07-06</span>
+      <span class="chip">แหล่ง: Trip.com · TripAdvisor · Booking · Agoda · Google</span>
+      <span class="chip">รีวิวยืนยันแล้ว 12 ใบ + ธีมเสริม</span>
+    </div>
+  </header>
+
+  <div class="note">
+    <b>อ่านก่อน: ความโปร่งใสของข้อมูล</b>
+    <ul>
+      <li><b>ทุกแถวมีลิงก์ต้นทางจริง</b> ที่เปิดเข้าถึงได้ · ช่องไหนเข้าไม่ถึง เขียนตรงๆ ว่า "เข้าไม่ถึง" ไม่กรอกข้อมูลมั่ว</li>
+      <li><b>"จำนวนรีวิวของผู้รีวิว" ไม่ได้เลขจริงแม้แต่ช่องเดียว</b>: Booking / Agoda / Trip.com ไม่แสดงข้อมูลนี้โดยดีไซน์ (N/A) · TripAdvisor มีฟีลด์นี้แต่หน้าโปรไฟล์ถูกบล็อก (403) ต้องเปิดเบราว์เซอร์จริงถึงจะดึงได้</li>
+      <li><b>Agoda &amp; Google เข้าไม่ถึงทั้งหมด</b> (เป็นหน้า JavaScript ล้วน) · <b>Booking</b> เข้าถึงได้แค่ ~25 รีวิวล่าสุด ซึ่งไม่มีใบ ≤5/10 · ช่องว่างนี้คือ "เข้าไม่ถึง" ไม่ใช่ "ไม่มีรีวิวลบ"</li>
+    </ul>
+  </div>
+
+  <!-- 1 -->
+  <section class="hotel">
+    <div class="htop"><span class="hnum">1</span><h2>Oaks Sydney Goldsbrough Suites</h2></div>
+    <p class="verdict">ธีมร้องเรียนหลัก: <b>ตึกเก่า · ความสะอาด · แมลงสาบ · เสียงลอดห้อง/ทำเลใต้ทางด่วน</b></p>
+    <div class="tscroll"><table>
+      <thead><tr><th>แหล่ง</th><th>ผู้รีวิว</th><th># รีวิวผู้รีวิว</th><th>วันที่</th><th>คะแนน</th><th>ปัญหาที่บ่น</th></tr></thead>
+      <tbody>
+        <tr><td class="src rv"><a href="https://in.trip.com/hotels/oaks-goldsbrough-darling-harbour-hotel-detail-968590/699561/review.html">Trip.com</a></td><td>Guest User</td><td class="na">N/A</td><td class="date">6 เม.ย. 2026</td><td class="score s-bad">2.5/10</td><td>ตึกเก่า ไม่มีแสงธรรมชาติ · แทบไม่มีฉนวนกันเสียงระหว่างห้อง/ทางเดิน · สกปรก (พื้น·ช่องลม·ครัว) · ทำเลใต้ทางด่วน</td></tr>
+        <tr><td class="src rv"><a href="https://in.trip.com/hotels/oaks-goldsbrough-darling-harbour-hotel-detail-968590/699561/review.html">Trip.com</a></td><td>Guest User</td><td class="na">N/A</td><td class="date">19 เม.ย. 2026</td><td class="score s-warn">5.5/10<span class="tag tag-bl">borderline</span></td><td>เครื่องครัวเก่า พื้นครัวไม่สะอาด · เฟอร์นิเจอร์โทรม สีลอก · ห้องน้ำสภาพแย่ · อุปกรณ์ยิมขึ้นสนิม "worn-out"</td></tr>
+        <tr><td class="src rv"><a href="https://in.trip.com/hotels/oaks-goldsbrough-darling-harbour-hotel-detail-968590/699561/review.html">Trip.com</a></td><td>Emzzzzzz</td><td class="na">N/A</td><td class="date">8 มิ.ย. 2026</td><td class="score s-warn">5.5/10<span class="tag tag-bl">borderline</span></td><td><b>แมลงสาบทั่วห้อง</b>: ผนัง ตู้ พื้น · TV ใช้ไม่ได้ · WiFi หลุด</td></tr>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.com.au/Hotel_Review-g23143306-d630951-Reviews-Oaks_Sydney_Goldsbrough_Suites-Pyrmont_New_South_Wales.html">TripAdvisor</a></td><td>Kayla T</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">ต.ค. 2025</td><td class="score s-warn">3/5<span class="tag tag-fb">fallback</span></td><td>"Would not Stay Again":ไม่แจ้งว่าไม่มีแม่บ้านรายวัน · ถังขยะเล็กเกิน · ปลั๊กไม่พอ · ขอใบเสร็จเช็คเอาต์ยาก</td></tr>
+      </tbody>
+    </table></div>
+    <div class="gaps">
+      <span><span class="dot d-block"></span>Booking: ไม่พบใบ ≤5/10 ในรีวิวที่เข้าถึงได้ (ต่ำสุด 7/10)</span>
+      <span><span class="dot d-no"></span>Agoda: เข้าไม่ถึง (JS)</span>
+      <span><span class="dot d-no"></span>Google: เข้าไม่ถึง</span>
+    </div>
+    <p class="aside">เสริม (ระบุชื่อ/วันที่รายใบไม่ได้): TripAdvisor มีรีวิวเก่ากล่าวถึงแมลงสาบตายในตู้ · เชื้อราในฝักบัว · พรมเหมือนไม่ได้ดูดฝุ่นเป็นเดือน (โผล่ใน search summary แต่เปิดหน้าเต็มไม่ผ่าน)</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="hotel">
+    <div class="htop"><span class="hnum">2</span><h2>Rydges Darling Square Apartment Hotel</h2></div>
+    <p class="verdict">ธีมร้องเรียนหลัก: <b>housekeeping/ความเป็นส่วนตัว · ลิฟต์ · เสียงถนน · บริการหน้าเคาน์เตอร์</b></p>
+    <div class="tscroll"><table>
+      <thead><tr><th>แหล่ง</th><th>ผู้รีวิว</th><th># รีวิวผู้รีวิว</th><th>วันที่</th><th>คะแนน</th><th>ปัญหาที่บ่น</th></tr></thead>
+      <tbody>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.in/ShowUserReviews-g255060-d256627-r1010568677-Rydges_Darling_Square_Apartment_Hotel-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>Karen C</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">มิ.ย. 2025</td><td class="score s-bad">1/5</td><td>"Avoid":เสียงถนนรบกวนการนอน · เครดิต Go Green $10/วัน สัญญาแล้วเบี้ยว · แม่บ้านเข้าห้องโดยไม่แจ้งตอนกระเป๋าเปิด · ทิ้งหน้าต่างระเบียงไม่ล็อก</td></tr>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.com.au/ShowUserReviews-g255060-d256627-r955726864-Rydges_Darling_Square_Apartment_Hotel-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>NomadicOz</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">มิ.ย. 2024</td><td class="score s-bad">1/5</td><td>"Awful":สมาชิก Rydges rewards ระดับสูงสุด: "worst experience I have ever had in a Rydges" · Value 1/5 · Cleanliness 1/5 · จะไม่กลับมา</td></tr>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.com.sg/ShowUserReviews-g255060-d256627-r923583578-Rydges_Darling_Square_Apartment_Hotel-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>Phillip H</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">ต.ค. 2023</td><td class="score s-warn">2/5</td><td>"Below Par":ครัวสกปรก รอยมือบนเครื่องดูดควัน · ห้องน้ำ "old, small, dated and dirty" มีเชื้อรา · งานซ่อมค้างคา · ผ้าเช็ดตัวไม่พอ</td></tr>
+      </tbody>
+    </table></div>
+    <div class="gaps">
+      <span><span class="dot d-block"></span>Trip.com: หน้า review แสดงเฉพาะรีวิวบวก (ต่ำสุดเข้าถึง 7/10)</span>
+      <span><span class="dot d-block"></span>Booking: ไม่พบใบ ≤5/10 (ต่ำสุด 7/10)</span>
+      <span><span class="dot d-no"></span>Agoda: เข้าไม่ถึง</span>
+      <span><span class="dot d-no"></span>Google: เข้าไม่ถึง</span>
+    </div>
+    <p class="aside">Trip.com/หลายแหล่งมี summary กล่าวถึงรีวิว 1 ดาว (คืนมัดจำช้า · ลิฟต์ใช้ได้ตัวเดียวและสกปรก · เสียงถนน · WiFi ไม่เสถียร) แต่เปิดถึงตัวรีวิวรายใบไม่ได้ · ธีมลิฟต์เสีย/รอนานโผล่ซ้ำหลายแหล่ง</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="hotel">
+    <div class="htop"><span class="hnum">3</span><h2>Veriu Broadway</h2></div>
+    <p class="verdict">ธีมร้องเรียนหลัก: <b>ปฏิบัติการจอง/บีบจ่ายเงินนอกระบบ</b> (ตัวห้องคะแนนดีจริง 8.6–8.7)</p>
+    <div class="tscroll"><table>
+      <thead><tr><th>แหล่ง</th><th>ผู้รีวิว</th><th># รีวิวผู้รีวิว</th><th>วันที่</th><th>คะแนน</th><th>ปัญหาที่บ่น</th></tr></thead>
+      <tbody>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.com/ShowUserReviews-g255060-d12318566-r986642005-Veriu_Broadway-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>Annelise B</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">ธ.ค. 2024</td><td class="score s-bad">1/5</td><td>บีบให้จ่ายผ่านลิงก์ SMS นอก Booking.com (แพงกว่า $20) · พอไม่จ่าย <b>ถูกยกเลิกจองก่อนเช็คอิน 2 ชม.</b> ทั้งที่มีลูก 1 ขวบ · ถูกโยนไปที่พักอื่น</td></tr>
+        <tr><td class="src rv"><a href="https://us.trip.com/hotels/ultimo-hotel-detail-8331448/veriu-broadway-sydney/review.html">Trip.com</a></td><td>Anonymous User</td><td class="na">N/A</td><td class="date">6 มิ.ย. 2026</td><td class="score s-warn">5.5/10<span class="tag tag-bl">borderline</span></td><td>"It's a bit run-down":สภาพโทรม ไม่สมราคา</td></tr>
+      </tbody>
+    </table></div>
+    <div class="gaps">
+      <span><span class="dot d-block"></span>Booking: ไม่พบใบ ≤5/10 (คะแนนดีจริง ต่ำสุด 8.0)</span>
+      <span><span class="dot d-no"></span>Agoda: เข้าไม่ถึง (ไม่เจอแม้แต่ listing)</span>
+      <span><span class="dot d-no"></span>Google: เข้าไม่ถึง</span>
+    </div>
+    <p class="aside">โปรไฟล์รีวิวลบน้อยจริง: TripAdvisor 598 ใบ มี Poor 10 + Terrible 16 (~4%) · รีวิวลบเก่ากว่าเกินขอบเขต 2026 จึงไม่นับ</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="hotel">
+    <div class="htop"><span class="hnum">4</span><h2>Furama Darling Harbour</h2></div>
+    <p class="verdict">ธีมร้องเรียนหลัก: <b>ความสะอาด/สุขอนามัย · ระบบน้ำ-ท่อ · ทำเลจริงคือ Chinatown ไม่ใช่ Darling Harbour</b></p>
+    <div class="tscroll"><table>
+      <thead><tr><th>แหล่ง</th><th>ผู้รีวิว</th><th># รีวิวผู้รีวิว</th><th>วันที่</th><th>คะแนน</th><th>ปัญหาที่บ่น</th></tr></thead>
+      <tbody>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.com.sg/ShowUserReviews-g255060-d255396-r987276550-Furama_Darling_Harbour-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>Simon E</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">ม.ค. 2025</td><td class="score s-warn">3/5<span class="tag tag-fb">fallback</span></td><td>น้ำห้องน้ำไม่ระบาย <b>ไหลซึมใต้ประตูเข้าห้องนอน</b> · ผ้าม่านฝักบัวสั้น ลื่นอันตราย · ตู้เสื้อผ้าไม่พอ · ต้องซ่อมบำรุงทั้งระบบ</td></tr>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.co.uk/ShowUserReviews-g255060-d255396-r953350058-Furama_Darling_Harbour-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>mamatheexplorerph</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">มิ.ย. 2024</td><td class="score s-warn">2/5</td><td>"Not Worth It":ถุงมือทำความสะอาด+ขยะถูกทิ้งในห้อง · <b>"I got rashes every night"</b> (ผื่นทุกคืน) · โฆษณา Darling Harbour แต่จริงอยู่ Chinatown</td></tr>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.com/ShowUserReviews-g255060-d255396-r949115775-Furama_Darling_Harbour-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>Pam A</td><td class="na">โปรไฟล์ถูกบล็อก</td><td class="date">พ.ค. 2024</td><td class="score s-bad">1/5</td><td>"Do not stay":ห้อง "terrible" เฟอร์นิเจอร์แทบไม่มี · ห้องน้ำประหลาด น้ำไหลอ่อน · มีแต่กาแฟสำเร็จรูป · ไม่ถึงมาตรฐาน 4 ดาว</td></tr>
+        <tr><td class="src rv"><a href="https://www.tripadvisor.com/ShowUserReviews-g255060-d255396-r944724166-Furama_Darling_Harbour-Sydney_New_South_Wales.html">TripAdvisor</a></td><td>CrowAustralia</td><td class="na">โปรไฟล์ 403</td><td class="date">มี.ค. 2024</td><td class="score s-bad">1/5</td><td>"Dishonest Front Office":พยายามลดเกรดห้อง 34→29 ตร.ม. · ขอทำความสะอาด 8:30 บ่ายสองยังไม่ทำ · กล่าวหาพนักงานว่า "cheat" ลูกค้า</td></tr>
+      </tbody>
+    </table></div>
+    <div class="gaps">
+      <span><span class="dot d-block"></span>Trip.com: หน้าระบุมี "18 negative reviews" + summary บ่นกลิ่นท่อ/เชื้อราในพรม แต่ render เฉพาะรีวิวบวก</span>
+      <span><span class="dot d-block"></span>Booking: ไม่พบใบ ≤5/10 (ต่ำสุด 7/10)</span>
+      <span><span class="dot d-no"></span>Agoda: เข้าไม่ถึง (rebrand จาก Holiday Inn)</span>
+      <span><span class="dot d-no"></span>Google: เข้าไม่ถึง</span>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>วิธีเก็บข้อมูล:</b> ค้นจริงผ่าน web fetch เมื่อ 2026-07-06 · เกณฑ์รีวิวแย่ = ≤5/10 (Booking/Agoda) · ≤2/5 (TripAdvisor/Google/Trip.com) · รีวิว "borderline 5.5/10" และ "fallback 3/5" ใส่ไว้เพราะเนื้อหาเชิงลบชัดและปี 2026 ที่ ≤เกณฑ์เข้าถึงได้มีจำกัด · ทุกใบมีลิงก์ต้นทางให้ตรวจย้อนได้</p>
+    <p><b>ข้อจำกัดที่ควรรู้:</b> "จำนวนรีวิวของผู้รีวิว" ดึงเลขจริงไม่ได้เลย (แพลตฟอร์มไม่แสดง / โปรไฟล์ถูกบล็อก) · Agoda &amp; Google เข้าไม่ถึงทั้งหมด (ต้องเปิดเบราว์เซอร์จริงถึงจะได้เพิ่ม) · รีวิวเป็นความเห็นส่วนบุคคลของผู้รีวิว ไม่ใช่ข้อเท็จจริงที่พิสูจน์แล้ว</p>
+    <p>x-files · Sydney bad-reviews digest · 2026-07-06</p>
+  </footer>
+
+</div>
+<script>
+  var r=document.documentElement, t=document.getElementById('tg');
+  t.addEventListener('click',function(){
+    var cur=r.getAttribute('data-theme');
+    if(!cur){cur=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+    r.setAttribute('data-theme', cur==='dark'?'light':'dark');
+  });
+</script>
+</body>
+</html>
